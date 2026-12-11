@@ -4,6 +4,7 @@
 
 -- MISSION 1 : CRÉATION DE LA BASE DE DONNÉES
 
+CREATE DATABASE videotheque;
 USE videotheque;
 
 
